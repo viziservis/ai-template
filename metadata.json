@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Live Voice Chat",
+  "description": "Engage in natural, low-latency, real-time audio conversations powered by Gemini 3.1 Live via WebSockets.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
